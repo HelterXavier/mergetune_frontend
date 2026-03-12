@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+
+.bg-color-orange-600 {
+  background-color: #F53F3C;
+}
+
+.bg-color-orange-700 {
+  background-color: #D73734;
+}
+
+.border-color-orange-300 {
+  border-color: #fc4b48;
+}
+
+.border-color-orange-600 {
+  border-color: #F53F3C;
+}
+
+.ring-orange-500 {
+  --tw-ring-color: #F53F3C;
+}
